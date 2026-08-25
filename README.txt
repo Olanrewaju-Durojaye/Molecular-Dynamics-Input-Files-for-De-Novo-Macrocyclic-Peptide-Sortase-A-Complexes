@@ -33,7 +33,8 @@ starting structures, GROMACS topology files, and simulation parameter files.
 
 SrtA_macrocyclic_peptide_MD_inputs/
 |
-|-- README.txt
+|-- charmm36-jul2021.ff/
+|   |-- [CHARMM36 force-field files and subdirectories]
 |
 |-- SMP01/
 |   |-- SMP01.pdb
@@ -234,19 +235,47 @@ md.mdp
     Parameters used for the production all-atom molecular dynamics simulation.
 
 
+D. Force-field files
+--------------------
+
+charmm36-jul2021.ff/
+
+    CHARMM36 force-field distribution used during preparation and simulation
+    of the SMP01, SMP41, and SMP103 complexes.
+
+    This directory is provided as a single shared top-level folder because
+    the same force-field distribution was used for all three simulation
+    systems. It contains the residue definitions, atom types, bonded and
+    nonbonded parameters, water/ion definitions, and other supporting
+    force-field files required by the corresponding GROMACS topologies.
+
+    The directory is included to document the exact CHARMM36 force-field
+    distribution employed in the reported simulations and to facilitate
+    reproduction and inspection of the deposited molecular topologies.
+
+
 --------------------------------------------------------------------------------
 6. FORCE FIELD AND SIMULATION SOFTWARE
 --------------------------------------------------------------------------------
 
 The molecular dynamics simulations were performed using GROMACS with the
-CHARMM36 force field (charmm36-jul2021.ff).
+CHARMM36 force field. The specific force-field distribution employed was:
 
-The exact GROMACS version, CHARMM36 distribution/version, water model,
-temperature, pressure, integration timestep, equilibration protocol, production
-simulation duration, and other simulation parameters are described in the
-corresponding manuscript and are additionally specified where applicable in
-the supplied .mdp and topology files.
+    charmm36-jul2021.ff
 
+A copy of this force-field directory is included at the top level of this
+archive and corresponds to the distribution used during preparation and
+simulation of all three peptide-SrtA systems.
+
+The same CHARMM36 force-field distribution was used for SMP01, SMP41, and
+SMP103. The force-field directory is therefore provided once rather than
+duplicated within each system-specific folder.
+
+The exact GROMACS version, water model, temperature, pressure, integration
+timestep, equilibration protocol, production simulation duration, and other
+simulation parameters are described in the associated manuscript and are
+additionally specified where applicable in the supplied .mdp and topology
+files.
 
 --------------------------------------------------------------------------------
 7. REPRODUCIBILITY
@@ -258,31 +287,48 @@ preparation.
 
 In particular, the repository enables inspection of:
 
-    1. the starting coordinates of each peptide–Sortase A complex;
+    1. the starting coordinates of each peptide-Sortase A complex;
     2. the molecular topology assigned to Sortase A;
     3. the molecular topology assigned to each macrocyclic peptide;
     4. the covalent peptide connectivity used during MD;
-    5. the position-restraint definitions; and
+    5. the position-restraint definitions;
     6. the GROMACS parameters used for minimization, equilibration, and
-       production MD.
-
-Large trajectory files generated from the production simulations are archived
-separately in Zenodo because of their sizes.
+       production MD; and
+    7. the CHARMM36 force-field distribution used to construct and simulate
+       the deposited systems.
 
 
 --------------------------------------------------------------------------------
-8. LARGE TRAJECTORY DATA
+8. MOLECULAR DYNAMICS TRAJECTORY AND SIMULATION DATA
 --------------------------------------------------------------------------------
 
-The production molecular dynamics trajectory files (.xtc) are not included
-in this repository.
-
-These files are deposited separately in Zenodo:
+Molecular dynamics trajectory and associated simulation-output data are
+deposited separately in Zenodo:
 
     Zenodo DOI: TO BE ADDED
 
-The Zenodo deposition contains the trajectory data associated with the
-simulations reported in the manuscript.
+The Zenodo dataset contains data from all three independent 2-microsecond
+production replicas of the SrtA-SMP01, SrtA-SMP41, and SrtA-SMP103
+complexes.
+
+For each replica, the deposited files include the processed molecular
+dynamics trajectory (.xtc), production run input file (.tpr), energy file
+(.edr), and final coordinate structure (.gro).
+
+To permit deposition of the complete set of replicated simulations within
+repository storage constraints, the deposited XTC trajectories were reduced
+from the substantially larger original production trajectories by retaining
+the protein-peptide complex and temporally subsampling the trajectory at
+100-ps intervals. The resulting XTC files therefore provide representative
+coordinate trajectories spanning the complete 2-microsecond simulation
+period while substantially reducing storage requirements.
+
+The original production simulations were generated and analyzed at the
+temporal resolution described in the associated manuscript. The reduced
+Zenodo XTC files are provided for data sharing, trajectory inspection, and
+reproducibility purposes and should not be interpreted as indicating that
+the original molecular dynamics simulations were performed or analyzed
+using a 100-ps trajectory-writing interval.
 
 
 --------------------------------------------------------------------------------
@@ -338,9 +384,13 @@ Email: olanrewaju.ayodeji-durojaye-ext@um6p.ma
 12. DATA AVAILABILITY
 --------------------------------------------------------------------------------
 
-The small molecular dynamics input files required to inspect and reproduce
-the simulation setup, including starting coordinates, GROMACS molecular
-topologies, position-restraint files, and run-parameter files, are publicly
-available in this repository.
+The molecular dynamics input files required to inspect and reproduce the
+simulation setup, including starting coordinates, GROMACS molecular
+topologies, position-restraint files, run-parameter files, and the
+CHARMM36 force-field distribution used for system preparation and simulation,
+are publicly available in this repository.
+
+The corresponding molecular dynamics trajectory and simulation-output data
+are described in Section 8.
 
 ================================================================================
