@@ -305,7 +305,14 @@ In particular, the repository enables inspection of:
 Molecular dynamics trajectory and associated simulation-output data are
 deposited separately in Zenodo:
 
-    Zenodo DOI: TO BE ADDED
+Zenodo citation:
+    Durojaye, O. A., Baammi, S., Moussaoui, M., EL HADAD, S., Alimoussa, L.,
+    Benhida, R., & Daoud, R. (2026). Replicated 2-μs molecular dynamics
+    trajectory and simulation data for de novo macrocyclic peptide-Sortase A
+    complexes [Dataset]. Zenodo.
+
+DOI:
+    https://doi.org/10.5281/zenodo.21888186
 
 The Zenodo dataset contains data from all three independent 2-microsecond
 production replicas of the SrtA-SMP01, SrtA-SMP41, and SrtA-SMP103
@@ -341,7 +348,7 @@ SMP103: a de novo-engineered macrocyclic peptide binder candidate targeting the 
 
 Authors:
 
-Olanrewaju Ayodeji Durojaye, Soukayna Baammi, Mohamed Moussaoui, Salaheddine EL HADAD, Loubna ALIMOUSSA, Rachid BENHIDA, Rachid Daoud,
+Olanrewaju Ayodeji Durojaye, Soukayna Baammi, Mohamed Moussaoui, Salaheddine EL HADAD, Loubna ALIMOUSSA, Rachid BENHIDA, Rachid Daoud
 
 Journal:
     
@@ -362,9 +369,14 @@ dataset.
 Publication citation:
     (To be added)
 
-Zenodo dataset:
-    (To be added)
+Zenodo citation:
+    Durojaye, O. A., Baammi, S., Moussaoui, M., EL HADAD, S., Alimoussa, L.,
+    Benhida, R., & Daoud, R. (2026). Replicated 2-μs molecular dynamics
+    trajectory and simulation data for de novo macrocyclic peptide-Sortase A
+    complexes [Dataset]. Zenodo.
 
+DOI:
+    https://doi.org/10.5281/zenodo.21888186
 
 --------------------------------------------------------------------------------
 11. CONTACT
