@@ -370,14 +370,21 @@ Zenodo dataset:
 11. CONTACT
 --------------------------------------------------------------------------------
 
-For questions concerning the simulation setup or deposited files, please
-contact:
+For questions concerning the simulation setup, data, or deposited files,
+please contact the corresponding authors:
 
-Corresponding authors: Olanrewaju Ayodeji Durojaye/Rachid Doaud
-    
-Institution: Chemical and Biochemical Sciences, Green Process Engineering, University Mohammed VI Polytechnic, 43150 Ben Guerir, Morocco
+Corresponding authors:
+    Olanrewaju Ayodeji Durojaye
+    Rachid Daoud
 
-Email: olanrewaju.ayodeji-durojaye-ext@um6p.ma
+Institution:
+    Chemical and Biochemical Sciences, Green Process Engineering,
+    University Mohammed VI Polytechnic,
+    43150 Ben Guerir, Morocco
+
+Email:
+    olanrewaju.ayodeji-durojaye-ext@um6p.ma
+    rachid.daoud@um6p.ma
 
 
 --------------------------------------------------------------------------------
@@ -390,7 +397,5 @@ topologies, position-restraint files, run-parameter files, and the
 CHARMM36 force-field distribution used for system preparation and simulation,
 are publicly available in this repository.
 
-The corresponding molecular dynamics trajectory and simulation-output data
-are described in Section 8.
 
 ================================================================================
