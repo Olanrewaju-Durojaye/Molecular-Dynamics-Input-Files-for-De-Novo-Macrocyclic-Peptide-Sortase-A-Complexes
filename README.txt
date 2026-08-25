@@ -319,9 +319,9 @@ To permit deposition of the complete set of replicated simulations within
 repository storage constraints, the deposited XTC trajectories were reduced
 from the substantially larger original production trajectories by retaining
 the protein-peptide complex and temporally subsampling the trajectory at
-100-ps intervals. The resulting XTC files therefore provide representative
-coordinate trajectories spanning the complete 2-microsecond simulation
-period while substantially reducing storage requirements.
+100-ps intervals. The resulting XTC files therefore provide processed trajectory 
+representations of all three independent 2-μs production simulations while 
+substantially reducing storage requirements.
 
 The original production simulations were generated and analyzed at the
 temporal resolution described in the associated manuscript. The reduced
