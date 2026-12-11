@@ -367,7 +367,7 @@ work, please cite the associated publication and the corresponding Zenodo
 dataset.
 
 Publication citation:
-    (To be added)
+    Durojaye, O. A., Baammi, S., Moussaoui, M., EL-HADAD, S., Alimoussa, L., Benhida, R., & Daoud, R. (2026). SMP103: a de novo-engineered macrocyclic peptide binder candidate targeting the virulence-associated transpeptidase Sortase A. Results in Engineering, 113447.
 
 Zenodo citation:
     Durojaye, O. A., Baammi, S., Moussaoui, M., EL HADAD, S., Alimoussa, L.,
