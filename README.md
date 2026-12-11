@@ -1,7 +1,7 @@
 # GROMACS Input Files for Sortase A–Macrocyclic Peptide MD Simulations
 
 **Repository title:**
-Molecular Dynamics Input Files for De Novo Macrocyclic Peptide–Sortase A
+Molecular Dynamics Input Files for De Novo Macrocyclic Peptide-Sortase A
 Complexes
 
 ## 1. Overview
@@ -17,7 +17,7 @@ binder candidates in complex with Staphylococcus aureus Sortase A (SrtA):
 
 The files are provided to facilitate reproducibility of the molecular dynamics
 simulation setup and to allow direct inspection of the molecular topology of
-each peptide–protein complex.
+each peptide-protein complex.
 
 Each system is stored in a separate directory and contains the corresponding
 starting structures, GROMACS topology files, and simulation parameter files.
